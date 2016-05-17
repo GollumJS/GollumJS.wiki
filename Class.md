@@ -1,7 +1,7 @@
 # Class
 
 
-## Create simple **class**
+## Create simple class
 
 ```javascript
 
