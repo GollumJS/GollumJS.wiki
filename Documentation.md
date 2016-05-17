@@ -1,5 +1,5 @@
 # Welcome to the GollumJS documentation!
 
 
-* GollumJs
-* Class
+* [GollumJS](GollumJS)
+* [Class](Class)
